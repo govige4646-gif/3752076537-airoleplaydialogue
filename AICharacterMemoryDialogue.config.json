@@ -1,0 +1,47 @@
+﻿{
+  "ShowDebugWindow": true,
+  "ShowFullPrompt": false,
+  "ShowRawAiOutput": false,
+  "ShowSummaryBubble": false,
+  "FontSize": 14,
+  "WindowWidth": 400,
+  "WindowHeight": 300,
+  "WindowFrameAlpha": 0.7,
+  "MaxChatRounds": 10,
+  "DebugChatRoundGap": 10,
+  "ActiveProvider": "DeepSeek",
+  "Providers": {
+    "DeepSeek": {
+      "ApiKey": "",
+      "Model": "deepseek-v4-flash"
+    },
+    "MIMO_PLAN": {
+      "ApiKey": "",
+      "Model": "mimo-v2.5",
+      "BaseUrl": "https://token-plan-cn.xiaomimimo.com/v1"
+    },
+    "MIMO_TOKEN": {
+      "ApiKey": "",
+      "Model": "mimo-v2.5"
+    }
+  },
+  "ApiTimeoutMs": 30000,
+  "UserPromptPrefix": "",
+  "MemoryReferenceChancePercent": 30,
+  "MonologueWeight": 30,
+  "CompanionTalkWeight": 70,
+  "MemoryReferenceCount": 3,
+  "MinDialogueRounds": 2,
+  "MaxDialogueRounds": 3,
+  "MinDialogueWords": 20,
+  "MaxDialogueWords": 45,
+  "MinSummaryWords": 40,
+  "MaxSummaryWords": 70,
+  "CommandEventWords": 20,
+  "NearbyRadius": 10,
+  "BubbleDisplaySeconds": 5,
+  "ReplyBubbleGapSeconds": 1,
+  "DialogueLineIntervalSeconds": 5,
+  "SummaryWriteGapSeconds": 0.5,
+  "AiTriggerCooldownSeconds": 25
+}
